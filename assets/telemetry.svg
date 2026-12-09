@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="Telemetry and 30-Day Commit Pulse">
+  <defs>
+    <linearGradient id="pulseFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C6FF00" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#C6FF00" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="190" fill="#09090B"/>
+  <rect x="0.5" y="0.5" width="899" height="189" fill="none" stroke="#242429" stroke-width="1"/>
+  <line x1="450" y1="16" x2="450" y2="174" stroke="#242429" stroke-width="1"/>
+  <line x1="8" y1="12" x2="16" y2="12" stroke="#242429" stroke-width="1"/>
+  <line x1="12" y1="8" x2="12" y2="16" stroke="#242429" stroke-width="1"/>
+  <line x1="884" y1="12" x2="892" y2="12" stroke="#242429" stroke-width="1"/>
+  <line x1="888" y1="8" x2="888" y2="16" stroke="#242429" stroke-width="1"/>
+  <line x1="8" y1="178" x2="16" y2="178" stroke="#242429" stroke-width="1"/>
+  <line x1="12" y1="174" x2="12" y2="182" stroke="#242429" stroke-width="1"/>
+  <line x1="884" y1="178" x2="892" y2="178" stroke="#242429" stroke-width="1"/>
+  <line x1="888" y1="174" x2="888" y2="182" stroke="#242429" stroke-width="1"/>
+
+  <!-- Left: Shipped Core -->
+  <text x="28" y="34" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.5">01 // SHIPPED CORE</text>
+  <text x="422" y="34" text-anchor="end" fill="#F2F2F4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">aryan475m/Axvel</text>
+
+  <rect x="28" y="48" width="126" height="46" fill="#121215" stroke="#242429" stroke-width="1"/>
+  <text x="38" y="64" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1">RELEASE</text>
+  <text x="38" y="83" fill="#C6FF00" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700">v1.0.0</text>
+
+  <rect x="162" y="48" width="126" height="46" fill="#121215" stroke="#242429" stroke-width="1"/>
+  <text x="172" y="64" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1">STARS</text>
+  <text x="172" y="83" fill="#F2F2F4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700">1</text>
+
+  <rect x="296" y="48" width="126" height="46" fill="#121215" stroke="#242429" stroke-width="1"/>
+  <text x="306" y="64" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1">LICENSE</text>
+  <text x="306" y="83" fill="#F2F2F4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">OPEN-SOURCE</text>
+
+  <text x="28" y="110" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">STACK: <tspan fill="#F2F2F4">Rust · Tauri v2 · Svelte 5</tspan></text>
+  <text x="28" y="124" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1">PUBLIC LANG DISTRIBUTION</text>
+  <rect x="28.00" y="130" width="227.57" height="7" fill="#C6FF00"/><rect x="255.57" y="130" width="61.13" height="7" fill="#8EA824"/><rect x="316.70" y="130" width="56.79" height="7" fill="#5A5A66"/><rect x="373.49" y="130" width="44.17" height="7" fill="#3E3E47"/><rect x="417.66" y="130" width="4.34" height="7" fill="#2A2A32"/>
+  <rect x="28" y="146" width="6" height="6" fill="#C6FF00"/><text x="38" y="152" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Rust 57.7%</text><rect x="164" y="146" width="6" height="6" fill="#8EA824"/><text x="174" y="152" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Svelte 15.5%</text><rect x="300" y="146" width="6" height="6" fill="#5A5A66"/><text x="310" y="152" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Jupyter 14.4%</text><rect x="28" y="162" width="6" height="6" fill="#3E3E47"/><text x="38" y="168" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">TypeScript 11.2%</text><rect x="164" y="162" width="6" height="6" fill="#2A2A32"/><text x="174" y="168" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">CSS 1.1%</text>
+
+  <!-- Right: 30-Day Commit Pulse -->
+  <text x="478" y="34" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.5">02 // 30-DAY COMMIT PULSE</text>
+  <text x="872" y="34" text-anchor="end" fill="#C6FF00" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">12 COMMITS</text>
+
+  <rect x="478" y="56" width="394" height="88" fill="#121215" stroke="#242429" stroke-width="1"/>
+  <line x1="479" y1="85.0" x2="871" y2="85.0" stroke="#242429" stroke-width="1" stroke-dasharray="3,4"/>
+  <line x1="479" y1="114.1" x2="871" y2="114.1" stroke="#242429" stroke-width="1" stroke-dasharray="3,4"/>
+
+  <path d="M 488.0,130.0 L 488.0,130.0 L 500.9,130.0 L 513.8,130.0 L 526.7,130.0 L 539.6,130.0 L 552.5,130.0 L 565.4,130.0 L 578.3,130.0 L 591.2,130.0 L 604.1,130.0 L 617.0,130.0 L 629.9,130.0 L 642.8,130.0 L 655.7,130.0 L 668.6,130.0 L 681.4,130.0 L 694.3,130.0 L 707.2,130.0 L 720.1,130.0 L 733.0,130.0 L 745.9,130.0 L 758.8,130.0 L 771.7,130.0 L 784.6,130.0 L 797.5,130.0 L 810.4,70.0 L 823.3,115.0 L 836.2,85.0 L 849.1,85.0 L 862.0,115.0 L 862.0,130.0 Z" fill="url(#pulseFill)"/>
+  <polyline fill="none" stroke="#C6FF00" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" points="488.0,130.0 500.9,130.0 513.8,130.0 526.7,130.0 539.6,130.0 552.5,130.0 565.4,130.0 578.3,130.0 591.2,130.0 604.1,130.0 617.0,130.0 629.9,130.0 642.8,130.0 655.7,130.0 668.6,130.0 681.4,130.0 694.3,130.0 707.2,130.0 720.1,130.0 733.0,130.0 745.9,130.0 758.8,130.0 771.7,130.0 784.6,130.0 797.5,130.0 810.4,70.0 823.3,115.0 836.2,85.0 849.1,85.0 862.0,115.0"/>
+  <circle cx="862.0" cy="115.0" r="3" fill="#C6FF00"/>
+
+  <text x="478" y="164" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.8">WINDOW: T-30D .. T-0</text>
+  <text x="872" y="164" text-anchor="end" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.8">SYNCED 2026-12-09 19:24 UTC</text>
+</svg>
