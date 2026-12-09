@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-label="Aryan Mahala Systems Profile">
-  <rect width="900" height="210" fill="#09090B"/>
-  <rect x="0.5" y="0.5" width="899" height="209" fill="none" stroke="#242429" stroke-width="1"/>
-  <line x1="8" y1="12" x2="16" y2="12" stroke="#242429" stroke-width="1"/>
-  <line x1="12" y1="8" x2="12" y2="16" stroke="#242429" stroke-width="1"/>
-  <line x1="884" y1="12" x2="892" y2="12" stroke="#242429" stroke-width="1"/>
-  <line x1="888" y1="8" x2="888" y2="16" stroke="#242429" stroke-width="1"/>
-  <line x1="8" y1="198" x2="16" y2="198" stroke="#242429" stroke-width="1"/>
-  <line x1="12" y1="194" x2="12" y2="202" stroke="#242429" stroke-width="1"/>
-  <line x1="884" y1="198" x2="892" y2="198" stroke="#242429" stroke-width="1"/>
-  <line x1="888" y1="194" x2="888" y2="202" stroke="#242429" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="210" viewBox="0 0 840 210" text-rendering="geometricPrecision" role="img" aria-label="Aryan Mahala Systems Profile">
+  <rect width="840" height="210" fill="#09090B" shape-rendering="crispEdges"/>
+  <rect x="0.5" y="0.5" width="839" height="209" fill="none" stroke="#242429" stroke-width="1" shape-rendering="crispEdges"/>
+  <line x1="8" y1="12.5" x2="16" y2="12.5" stroke="#242429" stroke-width="1" shape-rendering="crispEdges"/>
+  <line x1="12.5" y1="8" x2="12.5" y2="16" stroke="#242429" stroke-width="1" shape-rendering="crispEdges"/>
+  <line x1="824" y1="12.5" x2="832" y2="12.5" stroke="#242429" stroke-width="1" shape-rendering="crispEdges"/>
+  <line x1="828.5" y1="8" x2="828.5" y2="16" stroke="#242429" stroke-width="1" shape-rendering="crispEdges"/>
+  <line x1="8" y1="198.5" x2="16" y2="198.5" stroke="#242429" stroke-width="1" shape-rendering="crispEdges"/>
+  <line x1="12.5" y1="194" x2="12.5" y2="202" stroke="#242429" stroke-width="1" shape-rendering="crispEdges"/>
+  <line x1="824" y1="198.5" x2="832" y2="198.5" stroke="#242429" stroke-width="1" shape-rendering="crispEdges"/>
+  <line x1="828.5" y1="194" x2="828.5" y2="202" stroke="#242429" stroke-width="1" shape-rendering="crispEdges"/>
 
-  <text x="28" y="38" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.8">SYS.PROFILE // ARYAN475M</text>
+  <text x="28" y="38" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.6">SYS.PROFILE // ARYAN475M</text>
 
-  <rect x="676" y="22" width="196" height="24" fill="#121215" stroke="#C6FF00" stroke-width="1"/>
-  <circle cx="690" cy="34" r="3" fill="#C6FF00"/>
-  <text x="700" y="38" fill="#C6FF00" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">AXVEL V1.0.0 SHIPPED</text>
+  <rect x="612.5" y="21.5" width="200" height="25" fill="#121215" stroke="#C6FF00" stroke-width="1" shape-rendering="crispEdges"/>
+  <circle cx="627" cy="34" r="3.5" fill="#C6FF00" shape-rendering="geometricPrecision"/>
+  <text x="638" y="38.5" fill="#C6FF00" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">AXVEL V1.0.0 SHIPPED</text>
 
-  <text x="28" y="96" fill="#F2F2F4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="1.5">ARYAN MAHALA</text>
-  <text x="28" y="128" fill="#8A8A96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Systems Engineer · Local-First Software &amp; Air-Gapped AI</text>
+  <text x="28" y="96" fill="#F2F2F4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="1.4">ARYAN MAHALA</text>
+  <text x="28" y="128" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Systems Engineer · Local-First Software &amp; Air-Gapped AI</text>
 
-  <line x1="28" y1="156" x2="872" y2="156" stroke="#242429" stroke-width="1"/>
+  <line x1="28" y1="156.5" x2="812" y2="156.5" stroke="#242429" stroke-width="1" shape-rendering="crispEdges"/>
 
-  <text x="28" y="182" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.6">VIT Chennai · B.Tech CSE &apos;29</text>
-  <text x="872" y="182" text-anchor="end" fill="#F2F2F4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.6">Rust · C/C++ · Python · Linux</text>
+  <text x="28" y="183" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.5">VIT Chennai · B.Tech CSE &apos;29</text>
+  <text x="812" y="183" text-anchor="end" fill="#F2F2F4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.5">Rust · C/C++ · Python · Linux</text>
 </svg>
